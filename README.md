@@ -270,7 +270,7 @@ The code assumes a **20% reduction in treatment customers' churn probabilities**
 | **scikit-learn Pipeline** | Model preprocessing and evaluation | Reusable encoding, imputation, scaling and modeling |
 | **statsmodels + SciPy** | A/B test design and analysis | Power calculations, proportion tests and balance checks |
 | **Matplotlib** | Charts | Reproducible analysis figures |
-| **Tableau-ready CSV exports** | BI handoff | Easy input for future interactive dashboards |
+| **BI-ready CSV exports** | BI handoff | Easy input for future interactive dashboards |
 
 **Why DuckDB rather than MySQL, PostgreSQL, or Pandas alone?** All could complete this analysis. DuckDB was selected because the pipeline is a **local, batch analytical workload**, not an application that needs a database server, user transactions, or many simultaneous writers.
 
