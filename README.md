@@ -378,7 +378,7 @@ python run_all.py --skip-data
 - **Revenue scenarios:** Segment MRR exposure assumes recent churn persists. Customer-level expected MRR exposure is a probability-weighted measure, not a realized loss.
 - **Model interpretation:** Correlated predictors and coefficients must not be interpreted causally. Annual-renewal eligibility is particularly influential because of simulation rules.
 - **A/B simulation:** The treatment effect is explicitly assumed. ROI is annualized using a simplified value and cost calculation. Guardrails are specified but not fully evaluated against observed campaign data.
-- **BI status:** The project generates Matplotlib visualizations and Tableau-ready files; it does not automatically publish an interactive Tableau workbook.
+- **BI status:** The project generates Matplotlib visualizations and BI-ready files; it does not automatically publish an interactive BI workbook.
 
 ---
 
