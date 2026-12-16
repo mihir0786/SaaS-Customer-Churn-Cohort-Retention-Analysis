@@ -7,7 +7,7 @@
 
 A complete, reproducible analytics project exploring **when SaaS customers leave, which segments put recurring revenue at risk, who is likely to churn next, and how a retention campaign could be evaluated**.
 
-> **Project transparency:** This portfolio project uses **synthetic B2B SaaS data**. Model results are evaluated on simulated customer histories. The A/B test is a **simulation with an assumed treatment effect**, not an experiment conducted with real customers. Tableau-ready CSV exports are available; a published Tableau workbook has not been verified.
+> **Project transparency:** This portfolio project uses **synthetic B2B SaaS data**. Model results are evaluated on simulated customer histories. The A/B test is a **simulation with an assumed treatment effect**, not an experiment conducted with real customers. PowerBI-ready CSV exports are available.
 
 ---
 
